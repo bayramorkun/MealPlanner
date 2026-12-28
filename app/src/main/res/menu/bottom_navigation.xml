@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navRecipes"
+        android:icon="@drawable/ic_recipes"
+        android:title="Rezepte" />
+    <item
+        android:id="@+id/navWeekPlan"
+        android:icon="@drawable/ic_week_plan"
+        android:title="Wochenplan" />
+    <item
+        android:id="@+id/navShopping"
+        android:icon="@drawable/ic_shopping"
+        android:title="Einkauf" />
+    <item
+        android:id="@+id/navLogout"
+        android:icon="@drawable/ic_logout"
+        android:title="Logout" />
+</menu>
