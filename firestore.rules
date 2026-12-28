@@ -1,0 +1,18 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Jeder Nutzer darf nur seine eigenen Daten lesen und schreiben
+    match /users/{userId}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Rezeptvorschläge: alle angemeldeten Nutzer dürfen lesen. Die fünf festen Rezepte
+    // dürfen einmal angelegt, danach aber nicht mehr geändert oder gelöscht werden.
+    match /recipes_public/{recipeId} {
+      allow read: if request.auth != null;
+      allow create: if request.auth != null && recipeId.matches('vorschlag[0-4]');
+    }
+  }
+}
