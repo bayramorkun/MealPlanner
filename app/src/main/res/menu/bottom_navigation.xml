@@ -3,17 +3,18 @@
     <item
         android:id="@+id/navRecipes"
         android:icon="@drawable/ic_recipes"
-        android:title="Rezepte" />
+        android:title="@string/nav_recipes" />
     <item
         android:id="@+id/navWeekPlan"
         android:icon="@drawable/ic_week_plan"
-        android:title="Wochenplan" />
+        android:title="@string/nav_week_plan"
+        />
     <item
         android:id="@+id/navShopping"
         android:icon="@drawable/ic_shopping"
-        android:title="Einkauf" />
+        android:title="@string/nav_shopping" />
     <item
         android:id="@+id/navLogout"
         android:icon="@drawable/ic_logout"
-        android:title="Logout" />
+        android:title="@string/nav_logout" />
 </menu>
