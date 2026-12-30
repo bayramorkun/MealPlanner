@@ -47,4 +47,12 @@ public abstract class BaseActivity extends AppCompatActivity {
         Toast.makeText(getApplicationContext(), text, Toast.LENGTH_LONG).show();
     }
 
+    /** Wird bei allen Firestore-Zugriffen als Fehlerbehandlung benutzt. */
+    protected void showError(Exception e) {
+        // Direkt nach dem Logout meldet Firestore fehlende Rechte, das ist kein echter Fehler
+        if (auth.getCurrentUser() != null) {
+            showMessage(getString(R.string.error_database, e.getMessage()));
+        }
+    }
+
 }
