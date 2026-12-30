@@ -1,3 +1,91 @@
 <resources>
     <string name="app_name">MealPlanner</string>
+
+    <!-- Navigation -->
+    <string name="nav_recipes">Rezepte</string>
+    <string name="nav_week_plan">Wochenplan</string>
+    <string name="nav_shopping">Einkauf</string>
+    <string name="nav_logout">Logout</string>
+
+    <!-- Allgemein -->
+    <string name="save">Speichern</string>
+    <string name="delete">Löschen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="send">Senden</string>
+    <string name="error_required">Bitte ausfüllen</string>
+    <string name="error_database">Fehler bei der Datenbank: %1$s</string>
+    <string name="error_general">Fehler: %1$s</string>
+    <string name="error_network">Keine Internetverbindung</string>
+
+    <!-- Login und Registrierung -->
+    <string name="login">Login</string>
+    <string name="register">Registrieren</string>
+    <string name="email">E-Mail</string>
+    <string name="password">Passwort</string>
+    <string name="password_repeat">Passwort bestätigen</string>
+    <string name="forgot_password">Passwort vergessen?</string>
+    <string name="reset_title">Passwort zurücksetzen</string>
+    <string name="reset_sent">Falls ein Konto existiert, wurde eine E-Mail gesendet</string>
+    <string name="error_reset">Die E-Mail konnte nicht gesendet werden. Prüfe Adresse und Internetverbindung.</string>
+    <string name="error_empty">Bitte alle Felder ausfüllen</string>
+    <string name="error_password_short">Das Passwort braucht mindestens 6 Zeichen</string>
+    <string name="error_password_mismatch">Die Passwörter stimmen nicht überein</string>
+    <string name="error_email_missing">Bitte eine E-Mail-Adresse eingeben</string>
+    <string name="error_email_invalid">Die E-Mail-Adresse ist ungültig</string>
+    <string name="error_email_taken">Diese E-Mail-Adresse ist schon vergeben</string>
+    <string name="error_wrong_login">E-Mail oder Passwort ist falsch</string>
+
+    <!-- Rezepte -->
+    <string name="my_recipes">Meine Rezepte</string>
+    <string name="suggestions">Vorschläge</string>
+    <string name="new_recipe">+ Neues Rezept</string>
+    <string name="new_recipe_title">Neues Rezept</string>
+    <string name="edit_recipe">Rezept bearbeiten</string>
+    <string name="empty_recipes">Noch keine Rezepte vorhanden</string>
+    <string name="empty_suggestions">Keine Vorschläge vorhanden</string>
+    <string name="suggestion_details">Kategorie: %1$s\n\nZutaten:\n%2$s\n\nAnleitung:\n%3$s</string>
+    <string name="add_to_my_recipes">Zu meinen Rezepten</string>
+    <string name="recipe_added">Rezept hinzugefügt</string>
+    <string name="recipe_name">Name</string>
+    <string name="category">Kategorie</string>
+    <string name="ingredients">Zutaten</string>
+    <string name="instructions">Anleitung</string>
+    <string name="confirm_delete">Rezept wirklich löschen?</string>
+    <string-array name="categories">
+        <item>Frühstück</item>
+        <item>Mittagessen</item>
+        <item>Abendessen</item>
+        <item>Snack</item>
+        <item>Dessert</item>
+    </string-array>
+
+    <!-- Wochenplan -->
+    <string name="add_entry">+ Rezept hinzufügen</string>
+    <string name="remove_entry">Rezept entfernen</string>
+    <string name="choose_day">Wochentag wählen</string>
+    <string name="choose_recipe">Rezept für %1$s wählen</string>
+    <string name="choose_entry">Welchen Eintrag entfernen?</string>
+    <string name="nothing_planned">Nichts geplant</string>
+    <string name="plan_empty">Der Wochenplan ist noch leer</string>
+    <string name="no_recipes_yet">Lege zuerst ein Rezept an</string>
+    <string-array name="weekdays">
+        <item>Montag</item>
+        <item>Dienstag</item>
+        <item>Mittwoch</item>
+        <item>Donnerstag</item>
+        <item>Freitag</item>
+        <item>Samstag</item>
+        <item>Sonntag</item>
+    </string-array>
+
+    <!-- Einkaufsliste -->
+    <string name="shopping_title">Einkaufsliste</string>
+    <string name="item">Artikel</string>
+    <string name="amount">Menge (optional)</string>
+    <string name="add_item">Hinzufügen</string>
+    <string name="edit">Bearbeiten</string>
+    <string name="edit_item">Artikel bearbeiten</string>
+    <string name="delete_done">Erledigte löschen</string>
+    <string name="empty_shopping">Die Einkaufsliste ist leer</string>
+    <string name="error_item_name">Der Artikel braucht einen Namen</string>
 </resources>
